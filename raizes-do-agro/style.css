@@ -1,0 +1,77 @@
+*{
+}
+
+.texto-azul{
+max-width:500px;
+}
+
+.texto-azul h2{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.texto-azul ul{
+margin-top:20px;
+margin-left:20px;
+}
+
+.imagem-azul img{
+width:400px;
+border-radius:20px;
+}
+
+#quiz{
+padding:80px 20px;
+text-align:center;
+background:#f5f5f5;
+}
+
+.quiz-box{
+background:white;
+padding:30px;
+max-width:500px;
+margin:auto;
+border-radius:20px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.quiz-box button{
+display:block;
+width:100%;
+padding:15px;
+margin-top:10px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-weight:bold;
+}
+
+footer{
+background:#1B5E20;
+color:white;
+text-align:center;
+padding:40px 20px;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+gap:20px;
+}
+
+nav{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.texto-banner h2{
+font-size:32px;
+}
+
+.banner img{
+height:400px;
+}
+
+}

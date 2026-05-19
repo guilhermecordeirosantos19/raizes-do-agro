@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+Raízes do Agro | Itambaracá
+</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Fonte Google -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<!-- Biblioteca p5.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+<div class="logo-area">
+
+<img
+src="assets/img/logo/logo.png"
+alt="Logo Raízes do Agro"
+>
+
+<div>
+
+<h1>Raízes do Agro</h1>
+
+<p>
+Conectando Itambaracá ao futuro sustentável
+</p>
+
+</div>
+
+</div>
+
+<nav>
+
+<a href="#inicio">Início</a>
+
+<a href="#projeto">Projeto</a>
+
+<a href="#entrevistas">Entrevistas</a>
+
+<a href="#solucoes">Soluções</a>
+
+<a href="#potencia-azul">Potência Azul</a>
+
+<a href="#quiz">Quiz</a>
+
+</nav>
+
+</header>
+
+<!-- ================= BANNER ================= -->
+
+<section id="inicio" class="banner">
+
+<img
+src="assets/img/banner/banner-agro.jpg"
+alt="Banner Agro"
+>
+
+<div class="texto-banner">
+
+<h2>
+A força da nossa terra e das nossas águas
+</h2>
+
+<p>
+
+Conheça as soluções sustentáveis que estão
+transformando o agro em Itambaracá.
+
+</p>
+
+<a href="#entrevistas">
+
+<button>
+Conhecer as Histórias
+</button>
+
+</a>
+
+</div>
+
+</section>
+
+<!-- ================= PROJETO ================= -->
+
+<section id="projeto" class="projeto">
+
+<h2>
+Conheça o Projeto
+</h2>
+
+<p>
+
+O Projeto Raízes do Agro:
+conectando Itambaracá ao futuro sustentável
+tem como objetivo incentivar práticas agrícolas
+sustentáveis, fortalecer a piscicultura,
+estimular o uso de energia solar no campo
+e valorizar os produtores rurais da cidade.
+
+</p>
+
+<p>
+
+A proposta une tecnologia, preservação ambiental
+e inovação para mostrar que é possível produzir
+mais sem prejudicar o meio ambiente.
+
+</p>
+
+</section>
+
+<!-- ================= ENTREVISTAS ================= -->
+
+<section id="entrevistas">
+
+<h2 class="titulo-entrevistas">
+
+Vozes de Itambaracá
+
+</h2>
+
+<p class="subtitulo">
+
+Histórias inspiradoras de quem transforma
+o agro através da sustentabilidade.
+
+</p>
+
+<div class="cards-entrevistas">
+
+<!-- CARD 1 -->
+
+<div class="card">
+
+<img
+src="assets/img/produtores/joao-marta.jpg"
+alt="João e Marta"
+>
+
+<h3>
+Seu João e Dona Marta
+</h3>
+
+<p>
+
+“Com técnicas sustentáveis conseguimos melhorar
+a produtividade sem prejudicar a terra.”
+
+</p>
+
+<button onclick="mostrarEntrevista('entrevista1')">
+
+Ler entrevista
+
+</button>
+
+<div id="entrevista1" class="texto-entrevista">
+
+<p>
+
+Seu João:
+“Antes utilizávamos muitos químicos e o solo
+já não produzia como antigamente.”
+
+</p>
+
+<p>
+
+Dona Marta:
+“Começamos a investir em rotação de culturas,
+braquiária e compostagem.”
+
+</p>
+
+<p>
+
+Seu João:
+“Hoje conseguimos produzir mais gastando menos.”
+
+</p>
+
+</div>
+
+</div>
+
+<!-- CARD 2 -->
+
+<div class="card">
+
+<img
+src="assets/img/produtores/dito-peixe.jpg"
+alt="Dito do Peixe"
+>
+
+<h3>
+Dito do Peixe
+</h3>
+
+<p>
+
+“A piscicultura sustentável trouxe novas
+oportunidades para nossa família.”
+
+</p>
+
+<button onclick="mostrarEntrevista('entrevista2')">
+
+Ler entrevista
+
+</button>
+
+<div id="entrevista2" class="texto-entrevista">
+
+<p>
+
+“Hoje usamos sistemas de reaproveitamento
+de água nos tanques.”
+
+</p>
+
+<p>
+
+“Aprendemos a controlar melhor a oxigenação
+da água e reduzir desperdícios.”
+
+</p>
+
+<p>
+
+“A produção aumentou e os custos diminuíram.”
+
+</p>
+
+</div>
+
+</div>
+
+<!-- CARD 3 -->
+
+<div class="card">
+
+<img
+src="assets/img/produtores/carlos-solar.jpg"
+alt="Carlos Solar"
+>
+
+<h3>
+Carlos Solar
+</h3>
+
+<p>
+
+“A energia solar está transformando
+as propriedades rurais.”
+
+</p>
+
+<button onclick="mostrarEntrevista('entrevista3')">
+
+Ler entrevista
+
+</button>
+
+<div id="entrevista3" class="texto-entrevista">
+
+<p>
+
+“Muitos produtores gastavam muito com bombas
+e sistemas de irrigação.”
+
+</p>
+
+<p>
+
+“Com energia solar alguns reduziram até
+80% da conta de energia.”
+
+</p>
+
+<p>
+
+“Hoje vemos propriedades mais sustentáveis
+e independentes.”
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= SOLUÇÕES ================= -->
+
+<section id="solucoes" class="solucoes">
+
+<h2>
+Soluções Sustentáveis
+</h2>
+
+<div class="grid-solucoes">
+
+<div class="solucao">
+
+<img
+src="assets/img/icones/solo.png"
+alt="Solo"
+>
+
+<h3>
+Manejo do Solo
+</h3>
+
+<p>
+
+Uso de adubação verde, rotação de culturas
+e recuperação da fertilidade da terra.
+
+</p>
+
+</div>
+
+<div class="solucao">
+
+<img
+src="assets/img/icones/agua.png"
+alt="Água"
+>
+
+<h3>
+Irrigação Inteligente
+</h3>
+
+<p>
+
+Economia de água através de gotejamento
+e reaproveitamento da chuva.
+
+</p>
+
+</div>
+
+<div class="solucao">
+
+<img
+src="assets/img/icones/solar.png"
+alt="Solar"
+>
+
+<h3>
+Energia Solar
+</h3>
+
+<p>
+
+Painéis solares para reduzir custos
+e preservar o meio ambiente.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= POTÊNCIA AZUL ================= -->
+
+<section id="potencia-azul" class="potencia-azul">
+
+<div class="conteudo-azul">
+
+<div class="texto-azul">
+
+<h2>
+Potência Azul
+</h2>
+
+<p>
+
+A piscicultura é uma das grandes forças
+econômicas de Itambaracá.
+
+</p>
+
+<p>
+
+Com tecnologias sustentáveis é possível
+produzir mais peixes utilizando menos água,
+energia e recursos naturais.
+
+</p>
+
+<ul>
+
+<li>
+Aeradores movidos a energia solar
+</li>
+
+<li>
+Reaproveitamento da água dos tanques
+</li>
+
+<li>
+Economia circular no campo
+</li>
+
+</ul>
+
+</div>
+
+<div class="imagem-azul">
+
+<img
+src="assets/img/banner/piscicultura.jpg"
+alt="Piscicultura"
+>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= QUIZ ================= -->
+
+<section id="quiz">
+
+<h2>
+Desafio Sustentável
+</h2>
+
+<p>
+
+Teste seus conhecimentos sobre sustentabilidade
+no campo.
+
+</p>
+
+<div id="quiz-container">
+
+</div>
+
+</section>
+
+<!-- ================= RODAPÉ ================= -->
+
+<footer>
+
+<h3>
+Raízes do Agro
+</h3>
+
+<p>
+
+Orgulho de ser de Itambaracá.
+Quem cuida da terra, garante o futuro.
+
+</p>
+
+<p>
+
+Projeto desenvolvido para o Agrinho 2026.
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
